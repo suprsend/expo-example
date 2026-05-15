@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "SuprSend Expo Example",
+    "slug": "suprsend-expo-example",
+    "version": "0.0.0",
+    "orientation": "portrait",
+    "scheme": "suprsendexpoexample",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.suprsendexpoexample",
+      "infoPlist": {
+        "UIBackgroundModes": ["remote-notification"]
+      },
+      "entitlements": {
+        "aps-environment": "development"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "googleServicesFile": "./google-services.json",
+      "package": "com.example.suprsendexpoexample"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "sounds": ["./assets/simplenotification.wav"],
+          "icon": "./assets/ic_stat_assignment_ind.png",
+          "color": "#ffffff"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_YOUR_EAS_PROJECT_ID"
+      }
+    }
+  }
+}

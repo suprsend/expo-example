@@ -1,0 +1,29 @@
+{
+  "name": "suprsend-expo-example",
+  "version": "0.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "start:go": "expo start",
+    "android": "expo run:android --device",
+    "ios": "expo run:ios --device",
+    "type:check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@suprsend/expo-sdk": "^0.1.0",
+    "expo": "~52.0.0",
+    "expo-notifications": "~0.29.0",
+    "expo-secure-store": "~14.0.0",
+    "expo-status-bar": "~2.0.0",
+    "react": "18.3.1",
+    "react-native": "0.76.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "@types/react": "~18.3.12",
+    "typescript": "~5.3.3"
+  },
+  "author": "sivaram000 <katta.sivaram@suprsend.com>",
+  "license": "MIT"
+}
